@@ -1,0 +1,250 @@
+nohup: ignoring input
+========================================
+Processing: EMK_023
+  R1: EMK_023_1.fq.gz
+  R2: EMK_023_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_023/EMK_023_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_023/EMK_023_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_023_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_023_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_023_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_023_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 34773740 Both Surviving: 34309289 (98.66%) Forward Only Surviving: 320371 (0.92%) Reverse Only Surviving: 137074 (0.39%) Dropped: 7006 (0.02%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_023
+
+========================================
+Processing: EMK_024
+  R1: EMK_024_1.fq.gz
+  R2: EMK_024_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_024/EMK_024_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_024/EMK_024_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_024_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_024_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_024_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_024_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 42171603 Both Surviving: 41703008 (98.89%) Forward Only Surviving: 311331 (0.74%) Reverse Only Surviving: 150868 (0.36%) Dropped: 6396 (0.02%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_024
+
+========================================
+Processing: EMK_025
+  R1: EMK_025_1.fq.gz
+  R2: EMK_025_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_025/EMK_025_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_025/EMK_025_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_025_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_025_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_025_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_025_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 43568853 Both Surviving: 43172162 (99.09%) Forward Only Surviving: 228041 (0.52%) Reverse Only Surviving: 161447 (0.37%) Dropped: 7203 (0.02%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_025
+
+========================================
+Processing: EMK_026
+  R1: EMK_026_1.fq.gz
+  R2: EMK_026_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_026/EMK_026_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_026/EMK_026_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_026_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_026_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_026_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_026_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 42411299 Both Surviving: 42103432 (99.27%) Forward Only Surviving: 147857 (0.35%) Reverse Only Surviving: 152917 (0.36%) Dropped: 7093 (0.02%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_026
+
+========================================
+Processing: EMK_027
+  R1: EMK_027_1.fq.gz
+  R2: EMK_027_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_027/EMK_027_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_027/EMK_027_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_027_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_027_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_027_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_027_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 46193832 Both Surviving: 45861277 (99.28%) Forward Only Surviving: 171809 (0.37%) Reverse Only Surviving: 155118 (0.34%) Dropped: 5628 (0.01%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_027
+
+========================================
+Processing: EMK_028
+  R1: EMK_028_1.fq.gz
+  R2: EMK_028_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_028/EMK_028_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_028/EMK_028_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_028_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_028_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_028_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_028_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 48823773 Both Surviving: 47892846 (98.09%) Forward Only Surviving: 732880 (1.50%) Reverse Only Surviving: 189716 (0.39%) Dropped: 8331 (0.02%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_028
+
+========================================
+Processing: EMK_029
+  R1: EMK_029_1.fq.gz
+  R2: EMK_029_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_029/EMK_029_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_029/EMK_029_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_029_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_029_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_029_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_029_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 42737094 Both Surviving: 42426431 (99.27%) Forward Only Surviving: 147917 (0.35%) Reverse Only Surviving: 156922 (0.37%) Dropped: 5824 (0.01%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_029
+
+========================================
+Processing: EMK_030
+  R1: EMK_030_1.fq.gz
+  R2: EMK_030_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_030/EMK_030_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_030/EMK_030_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_030_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_030_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_030_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_030_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 45486005 Both Surviving: 45032478 (99.00%) Forward Only Surviving: 277496 (0.61%) Reverse Only Surviving: 168750 (0.37%) Dropped: 7281 (0.02%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_030
+
+========================================
+Processing: EMK_031
+  R1: EMK_031_1.fq.gz
+  R2: EMK_031_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_031/EMK_031_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_031/EMK_031_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_031_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_031_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_031_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_031_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Exception in thread "main" java.util.zip.ZipException: Not in GZIP format
+	at java.util.zip.GZIPInputStream.readHeader(GZIPInputStream.java:165)
+	at java.util.zip.GZIPInputStream.<init>(GZIPInputStream.java:79)
+	at java.util.zip.GZIPInputStream.<init>(GZIPInputStream.java:91)
+	at org.usadellab.trimmomatic.util.ConcatGZIPInputStream$GZIPHelperInputStream.<init>(ConcatGZIPInputStream.java:100)
+	at org.usadellab.trimmomatic.util.ConcatGZIPInputStream$GZIPHelperInputStream.<init>(ConcatGZIPInputStream.java:96)
+	at org.usadellab.trimmomatic.util.ConcatGZIPInputStream.nextGzipInputStream(ConcatGZIPInputStream.java:38)
+	at org.usadellab.trimmomatic.util.ConcatGZIPInputStream.<init>(ConcatGZIPInputStream.java:16)
+	at org.usadellab.trimmomatic.fastq.FastqParser.parse(FastqParser.java:140)
+	at org.usadellab.trimmomatic.TrimmomaticPE.process(TrimmomaticPE.java:265)
+	at org.usadellab.trimmomatic.TrimmomaticPE.run(TrimmomaticPE.java:555)
+	at org.usadellab.trimmomatic.Trimmomatic.main(Trimmomatic.java:80)
+✗ Failed: EMK_031
+
+========================================
+Processing: EMK_032
+  R1: EMK_032_1.fq.gz
+  R2: EMK_032_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_032/EMK_032_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_032/EMK_032_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_032_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_032_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_032_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_032_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Exception in thread "main" java.util.zip.ZipException: Not in GZIP format
+	at java.util.zip.GZIPInputStream.readHeader(GZIPInputStream.java:165)
+	at java.util.zip.GZIPInputStream.<init>(GZIPInputStream.java:79)
+	at java.util.zip.GZIPInputStream.<init>(GZIPInputStream.java:91)
+	at org.usadellab.trimmomatic.util.ConcatGZIPInputStream$GZIPHelperInputStream.<init>(ConcatGZIPInputStream.java:100)
+	at org.usadellab.trimmomatic.util.ConcatGZIPInputStream$GZIPHelperInputStream.<init>(ConcatGZIPInputStream.java:96)
+	at org.usadellab.trimmomatic.util.ConcatGZIPInputStream.nextGzipInputStream(ConcatGZIPInputStream.java:38)
+	at org.usadellab.trimmomatic.util.ConcatGZIPInputStream.<init>(ConcatGZIPInputStream.java:16)
+	at org.usadellab.trimmomatic.fastq.FastqParser.parse(FastqParser.java:140)
+	at org.usadellab.trimmomatic.TrimmomaticPE.process(TrimmomaticPE.java:265)
+	at org.usadellab.trimmomatic.TrimmomaticPE.run(TrimmomaticPE.java:555)
+	at org.usadellab.trimmomatic.Trimmomatic.main(Trimmomatic.java:80)
+✗ Failed: EMK_032
+
+========================================
+Processing: EMK_033
+  R1: EMK_033_1.fq.gz
+  R2: EMK_033_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_033/EMK_033_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_033/EMK_033_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_033_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_033_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_033_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_033_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 57340334 Both Surviving: 53581758 (93.45%) Forward Only Surviving: 3427584 (5.98%) Reverse Only Surviving: 308443 (0.54%) Dropped: 22549 (0.04%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_033
+
+========================================
+Processing: EMK_034
+  R1: EMK_034_1.fq.gz
+  R2: EMK_034_2.fq.gz
+========================================
+TrimmomaticPE: Started with arguments:
+ -phred33 /home/stuint/M.C.L_A_26/EMK/EMK_034/EMK_034_1.fq.gz /home/stuint/M.C.L_A_26/EMK/EMK_034/EMK_034_2.fq.gz /home/stuint/VEPRIS_EMK/EMK_034_trimmed_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_034_unpaired_R1.fq.gz /home/stuint/VEPRIS_EMK/EMK_034_trimmed_R2.fq.gz /home/stuint/VEPRIS_EMK/EMK_034_unpaired_R2.fq.gz ILLUMINACLIP:/mnt/nas1/GraduatedStudentsData/LEEZY/Trimmomatic-0.39/adapters/TruSeq2-PE.fa:2:30:10 SLIDINGWINDOW:4:20 MINLEN:36
+Using PrefixPair: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT' and 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT'
+Using Long Clipping Sequence: 'AGATCGGAAGAGCGGTTCAGCAGGAATGCCGAGACCGATCTCGTATGCCGTCTTCTGCTTG'
+Using Long Clipping Sequence: 'TTTTTTTTTTAATGATACGGCGACCACCGAGATCTACAC'
+Using Long Clipping Sequence: 'TTTTTTTTTTCAAGCAGAAGACGGCATACGA'
+Using Long Clipping Sequence: 'CAAGCAGAAGACGGCATACGAGATCGGTCTCGGCATTCCTGCTGAACCGCTCTTCCGATCT'
+Using Long Clipping Sequence: 'AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT'
+ILLUMINACLIP: Using 1 prefix pairs, 6 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 38392639 Both Surviving: 38065403 (99.15%) Forward Only Surviving: 177921 (0.46%) Reverse Only Surviving: 141844 (0.37%) Dropped: 7471 (0.02%)
+TrimmomaticPE: Completed successfully
+✓ Success: EMK_034
+
+ALL TRIMMING COMPLETE!

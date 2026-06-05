@@ -1,0 +1,51 @@
+nohup: ignoring input
+=====================================================
+ HybPiper assembly started
+ CPUs: 8
+ Target: mega353.fasta
+ Output: /home/stuint/M.C.L_A_26/EMK/HYBPIPER_OUTPUT
+=====================================================
+---------------------------------------------------
+Checking sample: EMK_023
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_023
+---------------------------------------------------
+Checking sample: EMK_024
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_024
+---------------------------------------------------
+Checking sample: EMK_025
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_025
+---------------------------------------------------
+Checking sample: EMK_026
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_026
+---------------------------------------------------
+Checking sample: EMK_027
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_027
+---------------------------------------------------
+Checking sample: EMK_028
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_028
+---------------------------------------------------
+Checking sample: EMK_029
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_029
+---------------------------------------------------
+Checking sample: EMK_030
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_030
+---------------------------------------------------
+Checking sample: EMK_033
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_033
+---------------------------------------------------
+Checking sample: EMK_034
+▶ Running HybPiper (8 CPUs)...
+✔ Finished EMK_034
+=====================================================
+ ALL SAMPLES PROCESSED
+ Output saved to: /home/stuint/M.C.L_A_26/EMK/HYBPIPER_OUTPUT
+=====================================================

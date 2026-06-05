@@ -1,0 +1,1469 @@
+TreeShrink batch processing started at Sat May  9 21:05:13 CST 2026
+==============================================
+Found 243 gene trees to process...
+Processing gene ID 4471 (from 4471.final) (1/243)...
+  Using alignment: aligned_4471.FNA
+  Created: 4471.final_summary.txt
+  Created: 4471.final.tre
+  Created: 4471.final.txt
+Sat May  9 21:05:15 CST 2026: SUCCESS - 4471.final processed
+Processing gene ID 4527 (from 4527.final) (2/243)...
+  Using alignment: aligned_4527.FNA
+  Created: 4527.final_summary.txt
+  Created: 4527.final.tre
+  Created: 4527.final.txt
+Sat May  9 21:05:16 CST 2026: SUCCESS - 4527.final processed
+Processing gene ID 4691 (from 4691.final) (3/243)...
+  Using alignment: aligned_4691.FNA
+  Created: 4691.final_summary.txt
+  Created: 4691.final.tre
+  Created: 4691.final.txt
+Sat May  9 21:05:16 CST 2026: SUCCESS - 4691.final processed
+Processing gene ID 4724 (from 4724.final) (4/243)...
+  Using alignment: aligned_4724.FNA
+  Created: 4724.final_summary.txt
+  Created: 4724.final.tre
+  Created: 4724.final.txt
+Sat May  9 21:05:17 CST 2026: SUCCESS - 4724.final processed
+Processing gene ID 4744 (from 4744.final) (5/243)...
+  Using alignment: aligned_4744.FNA
+  Created: 4744.final_summary.txt
+  Created: 4744.final.tre
+  Created: 4744.final.txt
+Sat May  9 21:05:18 CST 2026: SUCCESS - 4744.final processed
+Processing gene ID 4757 (from 4757.final) (6/243)...
+  Using alignment: aligned_4757.FNA
+  Created: 4757.final_summary.txt
+  Created: 4757.final.tre
+  Created: 4757.final.txt
+Sat May  9 21:05:19 CST 2026: SUCCESS - 4757.final processed
+Processing gene ID 4796 (from 4796.final) (7/243)...
+  Using alignment: aligned_4796.FNA
+  Created: 4796.final_summary.txt
+  Created: 4796.final.tre
+  Created: 4796.final.txt
+Sat May  9 21:05:20 CST 2026: SUCCESS - 4796.final processed
+Processing gene ID 4806 (from 4806.final) (8/243)...
+  Using alignment: aligned_4806.FNA
+  Created: 4806.final_summary.txt
+  Created: 4806.final.tre
+  Created: 4806.final.txt
+Sat May  9 21:05:21 CST 2026: SUCCESS - 4806.final processed
+Processing gene ID 4893 (from 4893.final) (9/243)...
+  Using alignment: aligned_4893.FNA
+  Created: 4893.final_summary.txt
+  Created: 4893.final.tre
+  Created: 4893.final.txt
+Sat May  9 21:05:22 CST 2026: SUCCESS - 4893.final processed
+Processing gene ID 4932 (from 4932.final) (10/243)...
+  Using alignment: aligned_4932.FNA
+  Created: 4932.final_summary.txt
+  Created: 4932.final.tre
+  Created: 4932.final.txt
+Sat May  9 21:05:23 CST 2026: SUCCESS - 4932.final processed
+Processing gene ID 4942 (from 4942.final) (11/243)...
+  Using alignment: aligned_4942.FNA
+  Created: 4942.final_summary.txt
+  Created: 4942.final.tre
+  Created: 4942.final.txt
+Sat May  9 21:05:23 CST 2026: SUCCESS - 4942.final processed
+Processing gene ID 4951 (from 4951.final) (12/243)...
+  Using alignment: aligned_4951.FNA
+  Created: 4951.final_summary.txt
+  Created: 4951.final.tre
+  Created: 4951.final.txt
+Sat May  9 21:05:24 CST 2026: SUCCESS - 4951.final processed
+Processing gene ID 4954 (from 4954.final) (13/243)...
+  Using alignment: aligned_4954.FNA
+  Created: 4954.final_summary.txt
+  Created: 4954.final.tre
+  Created: 4954.final.txt
+Sat May  9 21:05:25 CST 2026: SUCCESS - 4954.final processed
+Processing gene ID 4989 (from 4989.final) (14/243)...
+  Using alignment: aligned_4989.FNA
+  Created: 4989.final_summary.txt
+  Created: 4989.final.tre
+  Created: 4989.final.txt
+Sat May  9 21:05:26 CST 2026: SUCCESS - 4989.final processed
+Processing gene ID 5018 (from 5018.final) (15/243)...
+  Using alignment: aligned_5018.FNA
+  Created: 5018.final_summary.txt
+  Created: 5018.final.tre
+  Created: 5018.final.txt
+Sat May  9 21:05:27 CST 2026: SUCCESS - 5018.final processed
+Processing gene ID 5034 (from 5034.final) (16/243)...
+  Using alignment: aligned_5034.FNA
+  Created: 5034.final_summary.txt
+  Created: 5034.final.tre
+  Created: 5034.final.txt
+Sat May  9 21:05:27 CST 2026: SUCCESS - 5034.final processed
+Processing gene ID 5064 (from 5064.final) (17/243)...
+  Using alignment: aligned_5064.FNA
+  Created: 5064.final_summary.txt
+  Created: 5064.final.tre
+  Created: 5064.final.txt
+Sat May  9 21:05:28 CST 2026: SUCCESS - 5064.final processed
+Processing gene ID 5090 (from 5090.final) (18/243)...
+  Using alignment: aligned_5090.FNA
+  Created: 5090.final_summary.txt
+  Created: 5090.final.tre
+  Created: 5090.final.txt
+Sat May  9 21:05:29 CST 2026: SUCCESS - 5090.final processed
+Processing gene ID 5104 (from 5104.final) (19/243)...
+  Using alignment: aligned_5104.FNA
+  Created: 5104.final_summary.txt
+  Created: 5104.final.tre
+  Created: 5104.final.txt
+Sat May  9 21:05:30 CST 2026: SUCCESS - 5104.final processed
+Processing gene ID 5116 (from 5116.final) (20/243)...
+  Using alignment: aligned_5116.FNA
+  Created: 5116.final_summary.txt
+  Created: 5116.final.tre
+  Created: 5116.final.txt
+Sat May  9 21:05:31 CST 2026: SUCCESS - 5116.final processed
+Processing gene ID 5123 (from 5123.final) (21/243)...
+  Using alignment: aligned_5123.FNA
+  Created: 5123.final_summary.txt
+  Created: 5123.final.tre
+  Created: 5123.final.txt
+Sat May  9 21:05:31 CST 2026: SUCCESS - 5123.final processed
+Processing gene ID 5131 (from 5131.final) (22/243)...
+  Using alignment: aligned_5131.FNA
+  Created: 5131.final_summary.txt
+  Created: 5131.final.tre
+  Created: 5131.final.txt
+Sat May  9 21:05:32 CST 2026: SUCCESS - 5131.final processed
+Processing gene ID 5138 (from 5138.final) (23/243)...
+  Using alignment: aligned_5138.FNA
+  Created: 5138.final_summary.txt
+  Created: 5138.final.tre
+  Created: 5138.final.txt
+Sat May  9 21:05:33 CST 2026: SUCCESS - 5138.final processed
+Processing gene ID 5162 (from 5162.final) (24/243)...
+  Using alignment: aligned_5162.FNA
+  Created: 5162.final_summary.txt
+  Created: 5162.final.tre
+  Created: 5162.final.txt
+Sat May  9 21:05:34 CST 2026: SUCCESS - 5162.final processed
+Processing gene ID 5163 (from 5163.final) (25/243)...
+  Using alignment: aligned_5163.FNA
+  Created: 5163.final_summary.txt
+  Created: 5163.final.tre
+  Created: 5163.final.txt
+Sat May  9 21:05:34 CST 2026: SUCCESS - 5163.final processed
+Processing gene ID 5168 (from 5168.final) (26/243)...
+  Using alignment: aligned_5168.FNA
+  Created: 5168.final_summary.txt
+  Created: 5168.final.tre
+  Created: 5168.final.txt
+Sat May  9 21:05:35 CST 2026: SUCCESS - 5168.final processed
+Processing gene ID 5177 (from 5177.final) (27/243)...
+  Using alignment: aligned_5177.FNA
+  Created: 5177.final_summary.txt
+  Created: 5177.final.tre
+  Created: 5177.final.txt
+Sat May  9 21:05:36 CST 2026: SUCCESS - 5177.final processed
+Processing gene ID 5188 (from 5188.final) (28/243)...
+  Using alignment: aligned_5188.FNA
+  Created: 5188.final_summary.txt
+  Created: 5188.final.tre
+  Created: 5188.final.txt
+Sat May  9 21:05:37 CST 2026: SUCCESS - 5188.final processed
+Processing gene ID 5200 (from 5200.final) (29/243)...
+  Using alignment: aligned_5200.FNA
+  Created: 5200.final_summary.txt
+  Created: 5200.final.tre
+  Created: 5200.final.txt
+Sat May  9 21:05:38 CST 2026: SUCCESS - 5200.final processed
+Processing gene ID 5206 (from 5206.final) (30/243)...
+  Using alignment: aligned_5206.FNA
+  Created: 5206.final_summary.txt
+  Created: 5206.final.tre
+  Created: 5206.final.txt
+Sat May  9 21:05:38 CST 2026: SUCCESS - 5206.final processed
+Processing gene ID 5220 (from 5220.final) (31/243)...
+  Using alignment: aligned_5220.FNA
+  Created: 5220.final_summary.txt
+  Created: 5220.final.tre
+  Created: 5220.final.txt
+Sat May  9 21:05:39 CST 2026: SUCCESS - 5220.final processed
+Processing gene ID 5257 (from 5257.final) (32/243)...
+  Using alignment: aligned_5257.FNA
+  Created: 5257.final_summary.txt
+  Created: 5257.final.tre
+  Created: 5257.final.txt
+Sat May  9 21:05:40 CST 2026: SUCCESS - 5257.final processed
+Processing gene ID 5264 (from 5264.final) (33/243)...
+  Using alignment: aligned_5264.FNA
+  Created: 5264.final_summary.txt
+  Created: 5264.final.tre
+  Created: 5264.final.txt
+Sat May  9 21:05:41 CST 2026: SUCCESS - 5264.final processed
+Processing gene ID 5271 (from 5271.final) (34/243)...
+  Using alignment: aligned_5271.FNA
+  Created: 5271.final_summary.txt
+  Created: 5271.final.tre
+  Created: 5271.final.txt
+Sat May  9 21:05:42 CST 2026: SUCCESS - 5271.final processed
+Processing gene ID 5273 (from 5273.final) (35/243)...
+  Using alignment: aligned_5273.FNA
+  Created: 5273.final_summary.txt
+  Created: 5273.final.tre
+  Created: 5273.final.txt
+Sat May  9 21:05:42 CST 2026: SUCCESS - 5273.final processed
+Processing gene ID 5280 (from 5280.final) (36/243)...
+  Using alignment: aligned_5280.FNA
+  Created: 5280.final_summary.txt
+  Created: 5280.final.tre
+  Created: 5280.final.txt
+Sat May  9 21:05:43 CST 2026: SUCCESS - 5280.final processed
+Processing gene ID 5299 (from 5299.final) (37/243)...
+  Using alignment: aligned_5299.FNA
+  Created: 5299.final_summary.txt
+  Created: 5299.final.tre
+  Created: 5299.final.txt
+Sat May  9 21:05:44 CST 2026: SUCCESS - 5299.final processed
+Processing gene ID 5318 (from 5318.final) (38/243)...
+  Using alignment: aligned_5318.FNA
+  Created: 5318.final_summary.txt
+  Created: 5318.final.tre
+  Created: 5318.final.txt
+Sat May  9 21:05:45 CST 2026: SUCCESS - 5318.final processed
+Processing gene ID 5326 (from 5326.final) (39/243)...
+  Using alignment: aligned_5326.FNA
+  Created: 5326.final_summary.txt
+  Created: 5326.final.tre
+  Created: 5326.final.txt
+Sat May  9 21:05:46 CST 2026: SUCCESS - 5326.final processed
+Processing gene ID 5328 (from 5328.final) (40/243)...
+  Using alignment: aligned_5328.FNA
+  Created: 5328.final_summary.txt
+  Created: 5328.final.tre
+  Created: 5328.final.txt
+Sat May  9 21:05:46 CST 2026: SUCCESS - 5328.final processed
+Processing gene ID 5333 (from 5333.final) (41/243)...
+  Using alignment: aligned_5333.FNA
+  Created: 5333.final_summary.txt
+  Created: 5333.final.tre
+  Created: 5333.final.txt
+Sat May  9 21:05:47 CST 2026: SUCCESS - 5333.final processed
+Processing gene ID 5339 (from 5339.final) (42/243)...
+  Using alignment: aligned_5339.FNA
+  Created: 5339.final_summary.txt
+  Created: 5339.final.tre
+  Created: 5339.final.txt
+Sat May  9 21:05:48 CST 2026: SUCCESS - 5339.final processed
+Processing gene ID 5343 (from 5343.final) (43/243)...
+  Using alignment: aligned_5343.FNA
+  Created: 5343.final_summary.txt
+  Created: 5343.final.tre
+  Created: 5343.final.txt
+Sat May  9 21:05:49 CST 2026: SUCCESS - 5343.final processed
+Processing gene ID 5347 (from 5347.final) (44/243)...
+  Using alignment: aligned_5347.FNA
+  Created: 5347.final_summary.txt
+  Created: 5347.final.tre
+  Created: 5347.final.txt
+Sat May  9 21:05:50 CST 2026: SUCCESS - 5347.final processed
+Processing gene ID 5355 (from 5355.final) (45/243)...
+  Using alignment: aligned_5355.FNA
+  Created: 5355.final_summary.txt
+  Created: 5355.final.tre
+  Created: 5355.final.txt
+Sat May  9 21:05:50 CST 2026: SUCCESS - 5355.final processed
+Processing gene ID 5398 (from 5398.final) (46/243)...
+  Using alignment: aligned_5398.FNA
+  Created: 5398.final_summary.txt
+  Created: 5398.final.tre
+  Created: 5398.final.txt
+Sat May  9 21:05:51 CST 2026: SUCCESS - 5398.final processed
+Processing gene ID 5406 (from 5406.final) (47/243)...
+  Using alignment: aligned_5406.FNA
+  Created: 5406.final_summary.txt
+  Created: 5406.final.tre
+  Created: 5406.final.txt
+Sat May  9 21:05:52 CST 2026: SUCCESS - 5406.final processed
+Processing gene ID 5422 (from 5422.final) (48/243)...
+  Using alignment: aligned_5422.FNA
+  Created: 5422.final_summary.txt
+  Created: 5422.final.tre
+  Created: 5422.final.txt
+Sat May  9 21:05:53 CST 2026: SUCCESS - 5422.final processed
+Processing gene ID 5426 (from 5426.final) (49/243)...
+  Using alignment: aligned_5426.FNA
+  Created: 5426.final_summary.txt
+  Created: 5426.final.tre
+  Created: 5426.final.txt
+Sat May  9 21:05:53 CST 2026: SUCCESS - 5426.final processed
+Processing gene ID 5428 (from 5428.final) (50/243)...
+  Using alignment: aligned_5428.FNA
+  Created: 5428.final_summary.txt
+  Created: 5428.final.tre
+  Created: 5428.final.txt
+Sat May  9 21:05:54 CST 2026: SUCCESS - 5428.final processed
+Processing gene ID 5430 (from 5430.final) (51/243)...
+  Using alignment: aligned_5430.FNA
+  Created: 5430.final_summary.txt
+  Created: 5430.final.tre
+  Created: 5430.final.txt
+Sat May  9 21:05:55 CST 2026: SUCCESS - 5430.final processed
+Processing gene ID 5434 (from 5434.final) (52/243)...
+  Using alignment: aligned_5434.FNA
+  Created: 5434.final_summary.txt
+  Created: 5434.final.tre
+  Created: 5434.final.txt
+Sat May  9 21:05:56 CST 2026: SUCCESS - 5434.final processed
+Processing gene ID 5449 (from 5449.final) (53/243)...
+  Using alignment: aligned_5449.FNA
+  Created: 5449.final_summary.txt
+  Created: 5449.final.tre
+  Created: 5449.final.txt
+Sat May  9 21:05:57 CST 2026: SUCCESS - 5449.final processed
+Processing gene ID 5454 (from 5454.final) (54/243)...
+  Using alignment: aligned_5454.FNA
+  Created: 5454.final_summary.txt
+  Created: 5454.final.tre
+  Created: 5454.final.txt
+Sat May  9 21:05:57 CST 2026: SUCCESS - 5454.final processed
+Processing gene ID 5460 (from 5460.final) (55/243)...
+  Using alignment: aligned_5460.FNA
+  Created: 5460.final_summary.txt
+  Created: 5460.final.tre
+  Created: 5460.final.txt
+Sat May  9 21:05:58 CST 2026: SUCCESS - 5460.final processed
+Processing gene ID 5463 (from 5463.final) (56/243)...
+  Using alignment: aligned_5463.FNA
+  Created: 5463.final_summary.txt
+  Created: 5463.final.tre
+  Created: 5463.final.txt
+Sat May  9 21:05:59 CST 2026: SUCCESS - 5463.final processed
+Processing gene ID 5469 (from 5469.final) (57/243)...
+  Using alignment: aligned_5469.FNA
+  Created: 5469.final_summary.txt
+  Created: 5469.final.tre
+  Created: 5469.final.txt
+Sat May  9 21:06:00 CST 2026: SUCCESS - 5469.final processed
+Processing gene ID 5477 (from 5477.final) (58/243)...
+  Using alignment: aligned_5477.FNA
+  Created: 5477.final_summary.txt
+  Created: 5477.final.tre
+  Created: 5477.final.txt
+Sat May  9 21:06:01 CST 2026: SUCCESS - 5477.final processed
+Processing gene ID 5531 (from 5531.final) (59/243)...
+  Using alignment: aligned_5531.FNA
+  Created: 5531.final_summary.txt
+  Created: 5531.final.tre
+  Created: 5531.final.txt
+Sat May  9 21:06:01 CST 2026: SUCCESS - 5531.final processed
+Processing gene ID 5536 (from 5536.final) (60/243)...
+  Using alignment: aligned_5536.FNA
+  Created: 5536.final_summary.txt
+  Created: 5536.final.tre
+  Created: 5536.final.txt
+Sat May  9 21:06:02 CST 2026: SUCCESS - 5536.final processed
+Processing gene ID 5578 (from 5578.final) (61/243)...
+  Using alignment: aligned_5578.FNA
+  Created: 5578.final_summary.txt
+  Created: 5578.final.tre
+  Created: 5578.final.txt
+Sat May  9 21:06:03 CST 2026: SUCCESS - 5578.final processed
+Processing gene ID 5594 (from 5594.final) (62/243)...
+  Using alignment: aligned_5594.FNA
+  Created: 5594.final_summary.txt
+  Created: 5594.final.tre
+  Created: 5594.final.txt
+Sat May  9 21:06:04 CST 2026: SUCCESS - 5594.final processed
+Processing gene ID 5596 (from 5596.final) (63/243)...
+  Using alignment: aligned_5596.FNA
+  Created: 5596.final_summary.txt
+  Created: 5596.final.tre
+  Created: 5596.final.txt
+Sat May  9 21:06:05 CST 2026: SUCCESS - 5596.final processed
+Processing gene ID 5599 (from 5599.final) (64/243)...
+  Using alignment: aligned_5599.FNA
+  Created: 5599.final_summary.txt
+  Created: 5599.final.tre
+  Created: 5599.final.txt
+Sat May  9 21:06:06 CST 2026: SUCCESS - 5599.final processed
+Processing gene ID 5620 (from 5620.final) (65/243)...
+  Using alignment: aligned_5620.FNA
+  Created: 5620.final_summary.txt
+  Created: 5620.final.tre
+  Created: 5620.final.txt
+Sat May  9 21:06:06 CST 2026: SUCCESS - 5620.final processed
+Processing gene ID 5644 (from 5644.final) (66/243)...
+  Using alignment: aligned_5644.FNA
+  Created: 5644.final_summary.txt
+  Created: 5644.final.tre
+  Created: 5644.final.txt
+Sat May  9 21:06:07 CST 2026: SUCCESS - 5644.final processed
+Processing gene ID 5656 (from 5656.final) (67/243)...
+  Using alignment: aligned_5656.FNA
+  Created: 5656.final_summary.txt
+  Created: 5656.final.tre
+  Created: 5656.final.txt
+Sat May  9 21:06:08 CST 2026: SUCCESS - 5656.final processed
+Processing gene ID 5660 (from 5660.final) (68/243)...
+  Using alignment: aligned_5660.FNA
+  Created: 5660.final_summary.txt
+  Created: 5660.final.tre
+  Created: 5660.final.txt
+Sat May  9 21:06:09 CST 2026: SUCCESS - 5660.final processed
+Processing gene ID 5664 (from 5664.final) (69/243)...
+  Using alignment: aligned_5664.FNA
+  Created: 5664.final_summary.txt
+  Created: 5664.final.tre
+  Created: 5664.final.txt
+Sat May  9 21:06:10 CST 2026: SUCCESS - 5664.final processed
+Processing gene ID 5670 (from 5670.final) (70/243)...
+  Using alignment: aligned_5670.FNA
+  Created: 5670.final_summary.txt
+  Created: 5670.final.tre
+  Created: 5670.final.txt
+Sat May  9 21:06:10 CST 2026: SUCCESS - 5670.final processed
+Processing gene ID 5699 (from 5699.final) (71/243)...
+  Using alignment: aligned_5699.FNA
+  Created: 5699.final_summary.txt
+  Created: 5699.final.tre
+  Created: 5699.final.txt
+Sat May  9 21:06:11 CST 2026: SUCCESS - 5699.final processed
+Processing gene ID 5703 (from 5703.final) (72/243)...
+  Using alignment: aligned_5703.FNA
+  Created: 5703.final_summary.txt
+  Created: 5703.final.tre
+  Created: 5703.final.txt
+Sat May  9 21:06:12 CST 2026: SUCCESS - 5703.final processed
+Processing gene ID 5721 (from 5721.final) (73/243)...
+  Using alignment: aligned_5721.FNA
+  Created: 5721.final_summary.txt
+  Created: 5721.final.tre
+  Created: 5721.final.txt
+Sat May  9 21:06:13 CST 2026: SUCCESS - 5721.final processed
+Processing gene ID 5733 (from 5733.final) (74/243)...
+  Using alignment: aligned_5733.FNA
+  Created: 5733.final_summary.txt
+  Created: 5733.final.tre
+  Created: 5733.final.txt
+Sat May  9 21:06:14 CST 2026: SUCCESS - 5733.final processed
+Processing gene ID 5744 (from 5744.final) (75/243)...
+  Using alignment: aligned_5744.FNA
+  Created: 5744.final_summary.txt
+  Created: 5744.final.tre
+  Created: 5744.final.txt
+Sat May  9 21:06:14 CST 2026: SUCCESS - 5744.final processed
+Processing gene ID 5770 (from 5770.final) (76/243)...
+  Using alignment: aligned_5770.FNA
+  Created: 5770.final_summary.txt
+  Created: 5770.final.tre
+  Created: 5770.final.txt
+Sat May  9 21:06:15 CST 2026: SUCCESS - 5770.final processed
+Processing gene ID 5802 (from 5802.final) (77/243)...
+  Using alignment: aligned_5802.FNA
+  Created: 5802.final_summary.txt
+  Created: 5802.final.tre
+  Created: 5802.final.txt
+Sat May  9 21:06:16 CST 2026: SUCCESS - 5802.final processed
+Processing gene ID 5815 (from 5815.final) (78/243)...
+  Using alignment: aligned_5815.FNA
+  Created: 5815.final_summary.txt
+  Created: 5815.final.tre
+  Created: 5815.final.txt
+Sat May  9 21:06:17 CST 2026: SUCCESS - 5815.final processed
+Processing gene ID 5821 (from 5821.final) (79/243)...
+  Using alignment: aligned_5821.FNA
+  Created: 5821.final_summary.txt
+  Created: 5821.final.tre
+  Created: 5821.final.txt
+Sat May  9 21:06:18 CST 2026: SUCCESS - 5821.final processed
+Processing gene ID 5822 (from 5822.final) (80/243)...
+  Using alignment: aligned_5822.FNA
+  Created: 5822.final_summary.txt
+  Created: 5822.final.tre
+  Created: 5822.final.txt
+Sat May  9 21:06:18 CST 2026: SUCCESS - 5822.final processed
+Processing gene ID 5840 (from 5840.final) (81/243)...
+  Using alignment: aligned_5840.FNA
+  Created: 5840.final_summary.txt
+  Created: 5840.final.tre
+  Created: 5840.final.txt
+Sat May  9 21:06:19 CST 2026: SUCCESS - 5840.final processed
+Processing gene ID 5841 (from 5841.final) (82/243)...
+  Using alignment: aligned_5841.FNA
+  Created: 5841.final_summary.txt
+  Created: 5841.final.tre
+  Created: 5841.final.txt
+Sat May  9 21:06:20 CST 2026: SUCCESS - 5841.final processed
+Processing gene ID 5849 (from 5849.final) (83/243)...
+  Using alignment: aligned_5849.FNA
+  Created: 5849.final_summary.txt
+  Created: 5849.final.tre
+  Created: 5849.final.txt
+Sat May  9 21:06:21 CST 2026: SUCCESS - 5849.final processed
+Processing gene ID 5853 (from 5853.final) (84/243)...
+  Using alignment: aligned_5853.FNA
+  Created: 5853.final_summary.txt
+  Created: 5853.final.tre
+  Created: 5853.final.txt
+Sat May  9 21:06:22 CST 2026: SUCCESS - 5853.final processed
+Processing gene ID 5857 (from 5857.final) (85/243)...
+  Using alignment: aligned_5857.FNA
+  Created: 5857.final_summary.txt
+  Created: 5857.final.tre
+  Created: 5857.final.txt
+Sat May  9 21:06:22 CST 2026: SUCCESS - 5857.final processed
+Processing gene ID 5858 (from 5858.final) (86/243)...
+  Using alignment: aligned_5858.FNA
+  Created: 5858.final_summary.txt
+  Created: 5858.final.tre
+  Created: 5858.final.txt
+Sat May  9 21:06:23 CST 2026: SUCCESS - 5858.final processed
+Processing gene ID 5859 (from 5859.final) (87/243)...
+  Using alignment: aligned_5859.FNA
+  Created: 5859.final_summary.txt
+  Created: 5859.final.tre
+  Created: 5859.final.txt
+Sat May  9 21:06:24 CST 2026: SUCCESS - 5859.final processed
+Processing gene ID 5865 (from 5865.final) (88/243)...
+  Using alignment: aligned_5865.FNA
+  Created: 5865.final_summary.txt
+  Created: 5865.final.tre
+  Created: 5865.final.txt
+Sat May  9 21:06:25 CST 2026: SUCCESS - 5865.final processed
+Processing gene ID 5866 (from 5866.final) (89/243)...
+  Using alignment: aligned_5866.FNA
+  Created: 5866.final_summary.txt
+  Created: 5866.final.tre
+  Created: 5866.final.txt
+Sat May  9 21:06:26 CST 2026: SUCCESS - 5866.final processed
+Processing gene ID 5893 (from 5893.final) (90/243)...
+  Using alignment: aligned_5893.FNA
+  Created: 5893.final_summary.txt
+  Created: 5893.final.tre
+  Created: 5893.final.txt
+Sat May  9 21:06:26 CST 2026: SUCCESS - 5893.final processed
+Processing gene ID 5899 (from 5899.final) (91/243)...
+  Using alignment: aligned_5899.FNA
+  Created: 5899.final_summary.txt
+  Created: 5899.final.tre
+  Created: 5899.final.txt
+Sat May  9 21:06:27 CST 2026: SUCCESS - 5899.final processed
+Processing gene ID 5910 (from 5910.final) (92/243)...
+  Using alignment: aligned_5910.FNA
+  Created: 5910.final_summary.txt
+  Created: 5910.final.tre
+  Created: 5910.final.txt
+Sat May  9 21:06:28 CST 2026: SUCCESS - 5910.final processed
+Processing gene ID 5913 (from 5913.final) (93/243)...
+  Using alignment: aligned_5913.FNA
+  Created: 5913.final_summary.txt
+  Created: 5913.final.tre
+  Created: 5913.final.txt
+Sat May  9 21:06:29 CST 2026: SUCCESS - 5913.final processed
+Processing gene ID 5918 (from 5918.final) (94/243)...
+  Using alignment: aligned_5918.FNA
+  Created: 5918.final_summary.txt
+  Created: 5918.final.tre
+  Created: 5918.final.txt
+Sat May  9 21:06:30 CST 2026: SUCCESS - 5918.final processed
+Processing gene ID 5919 (from 5919.final) (95/243)...
+  Using alignment: aligned_5919.FNA
+  Created: 5919.final_summary.txt
+  Created: 5919.final.tre
+  Created: 5919.final.txt
+Sat May  9 21:06:30 CST 2026: SUCCESS - 5919.final processed
+Processing gene ID 5921 (from 5921.final) (96/243)...
+  Using alignment: aligned_5921.FNA
+  Created: 5921.final_summary.txt
+  Created: 5921.final.tre
+  Created: 5921.final.txt
+Sat May  9 21:06:31 CST 2026: SUCCESS - 5921.final processed
+Processing gene ID 5922 (from 5922.final) (97/243)...
+  Using alignment: aligned_5922.FNA
+  Created: 5922.final_summary.txt
+  Created: 5922.final.tre
+  Created: 5922.final.txt
+Sat May  9 21:06:32 CST 2026: SUCCESS - 5922.final processed
+Processing gene ID 5926 (from 5926.final) (98/243)...
+  Using alignment: aligned_5926.FNA
+  Created: 5926.final_summary.txt
+  Created: 5926.final.tre
+  Created: 5926.final.txt
+Sat May  9 21:06:33 CST 2026: SUCCESS - 5926.final processed
+Processing gene ID 5933 (from 5933.final) (99/243)...
+  Using alignment: aligned_5933.FNA
+  Created: 5933.final_summary.txt
+  Created: 5933.final.tre
+  Created: 5933.final.txt
+Sat May  9 21:06:34 CST 2026: SUCCESS - 5933.final processed
+Processing gene ID 5940 (from 5940.final) (100/243)...
+  Using alignment: aligned_5940.FNA
+  Created: 5940.final_summary.txt
+  Created: 5940.final.tre
+  Created: 5940.final.txt
+Sat May  9 21:06:34 CST 2026: SUCCESS - 5940.final processed
+Processing gene ID 5942 (from 5942.final) (101/243)...
+  Using alignment: aligned_5942.FNA
+  Created: 5942.final_summary.txt
+  Created: 5942.final.tre
+  Created: 5942.final.txt
+Sat May  9 21:06:35 CST 2026: SUCCESS - 5942.final processed
+Processing gene ID 5944 (from 5944.final) (102/243)...
+  Using alignment: aligned_5944.FNA
+  Created: 5944.final_summary.txt
+  Created: 5944.final.tre
+  Created: 5944.final.txt
+Sat May  9 21:06:36 CST 2026: SUCCESS - 5944.final processed
+Processing gene ID 5945 (from 5945.final) (103/243)...
+  Using alignment: aligned_5945.FNA
+  Created: 5945.final_summary.txt
+  Created: 5945.final.tre
+  Created: 5945.final.txt
+Sat May  9 21:06:37 CST 2026: SUCCESS - 5945.final processed
+Processing gene ID 5949 (from 5949.final) (104/243)...
+  Using alignment: aligned_5949.FNA
+  Created: 5949.final_summary.txt
+  Created: 5949.final.tre
+  Created: 5949.final.txt
+Sat May  9 21:06:38 CST 2026: SUCCESS - 5949.final processed
+Processing gene ID 5950 (from 5950.final) (105/243)...
+  Using alignment: aligned_5950.FNA
+  Created: 5950.final_summary.txt
+  Created: 5950.final.tre
+  Created: 5950.final.txt
+Sat May  9 21:06:38 CST 2026: SUCCESS - 5950.final processed
+Processing gene ID 5958 (from 5958.final) (106/243)...
+  Using alignment: aligned_5958.FNA
+  Created: 5958.final_summary.txt
+  Created: 5958.final.tre
+  Created: 5958.final.txt
+Sat May  9 21:06:39 CST 2026: SUCCESS - 5958.final processed
+Processing gene ID 5960 (from 5960.final) (107/243)...
+  Using alignment: aligned_5960.FNA
+  Created: 5960.final_summary.txt
+  Created: 5960.final.tre
+  Created: 5960.final.txt
+Sat May  9 21:06:40 CST 2026: SUCCESS - 5960.final processed
+Processing gene ID 5977 (from 5977.final) (108/243)...
+  Using alignment: aligned_5977.FNA
+  Created: 5977.final_summary.txt
+  Created: 5977.final.tre
+  Created: 5977.final.txt
+Sat May  9 21:06:41 CST 2026: SUCCESS - 5977.final processed
+Processing gene ID 5980 (from 5980.final) (109/243)...
+  Using alignment: aligned_5980.FNA
+  Created: 5980.final_summary.txt
+  Created: 5980.final.tre
+  Created: 5980.final.txt
+Sat May  9 21:06:42 CST 2026: SUCCESS - 5980.final processed
+Processing gene ID 5981 (from 5981.final) (110/243)...
+  Using alignment: aligned_5981.FNA
+  Created: 5981.final_summary.txt
+  Created: 5981.final.tre
+  Created: 5981.final.txt
+Sat May  9 21:06:42 CST 2026: SUCCESS - 5981.final processed
+Processing gene ID 6000 (from 6000.final) (111/243)...
+  Using alignment: aligned_6000.FNA
+  Created: 6000.final_summary.txt
+  Created: 6000.final.tre
+  Created: 6000.final.txt
+Sat May  9 21:06:43 CST 2026: SUCCESS - 6000.final processed
+Processing gene ID 6003 (from 6003.final) (112/243)...
+  Using alignment: aligned_6003.FNA
+  Created: 6003.final_summary.txt
+  Created: 6003.final.tre
+  Created: 6003.final.txt
+Sat May  9 21:06:44 CST 2026: SUCCESS - 6003.final processed
+Processing gene ID 6004 (from 6004.final) (113/243)...
+  Using alignment: aligned_6004.FNA
+  Created: 6004.final_summary.txt
+  Created: 6004.final.tre
+  Created: 6004.final.txt
+Sat May  9 21:06:45 CST 2026: SUCCESS - 6004.final processed
+Processing gene ID 6016 (from 6016.final) (114/243)...
+  Using alignment: aligned_6016.FNA
+  Created: 6016.final_summary.txt
+  Created: 6016.final.tre
+  Created: 6016.final.txt
+Sat May  9 21:06:45 CST 2026: SUCCESS - 6016.final processed
+Processing gene ID 6026 (from 6026.final) (115/243)...
+  Using alignment: aligned_6026.FNA
+  Created: 6026.final_summary.txt
+  Created: 6026.final.tre
+  Created: 6026.final.txt
+Sat May  9 21:06:46 CST 2026: SUCCESS - 6026.final processed
+Processing gene ID 6034 (from 6034.final) (116/243)...
+  Using alignment: aligned_6034.FNA
+  Created: 6034.final_summary.txt
+  Created: 6034.final.tre
+  Created: 6034.final.txt
+Sat May  9 21:06:47 CST 2026: SUCCESS - 6034.final processed
+Processing gene ID 6036 (from 6036.final) (117/243)...
+  Using alignment: aligned_6036.FNA
+  Created: 6036.final_summary.txt
+  Created: 6036.final.tre
+  Created: 6036.final.txt
+Sat May  9 21:06:48 CST 2026: SUCCESS - 6036.final processed
+Processing gene ID 6038 (from 6038.final) (118/243)...
+  Using alignment: aligned_6038.FNA
+  Created: 6038.final_summary.txt
+  Created: 6038.final.tre
+  Created: 6038.final.txt
+Sat May  9 21:06:49 CST 2026: SUCCESS - 6038.final processed
+Processing gene ID 6041 (from 6041.final) (119/243)...
+  Using alignment: aligned_6041.FNA
+  Created: 6041.final_summary.txt
+  Created: 6041.final.tre
+  Created: 6041.final.txt
+Sat May  9 21:06:49 CST 2026: SUCCESS - 6041.final processed
+Processing gene ID 6048 (from 6048.final) (120/243)...
+  Using alignment: aligned_6048.FNA
+  Created: 6048.final_summary.txt
+  Created: 6048.final.tre
+  Created: 6048.final.txt
+Sat May  9 21:06:50 CST 2026: SUCCESS - 6048.final processed
+Processing gene ID 6050 (from 6050.final) (121/243)...
+  Using alignment: aligned_6050.FNA
+  Created: 6050.final_summary.txt
+  Created: 6050.final.tre
+  Created: 6050.final.txt
+Sat May  9 21:06:51 CST 2026: SUCCESS - 6050.final processed
+Processing gene ID 6051 (from 6051.final) (122/243)...
+  Using alignment: aligned_6051.FNA
+  Created: 6051.final_summary.txt
+  Created: 6051.final.tre
+  Created: 6051.final.txt
+Sat May  9 21:06:52 CST 2026: SUCCESS - 6051.final processed
+Processing gene ID 6064 (from 6064.final) (123/243)...
+  Using alignment: aligned_6064.FNA
+  Created: 6064.final_summary.txt
+  Created: 6064.final.tre
+  Created: 6064.final.txt
+Sat May  9 21:06:53 CST 2026: SUCCESS - 6064.final processed
+Processing gene ID 6068 (from 6068.final) (124/243)...
+  Using alignment: aligned_6068.FNA
+  Created: 6068.final_summary.txt
+  Created: 6068.final.tre
+  Created: 6068.final.txt
+Sat May  9 21:06:53 CST 2026: SUCCESS - 6068.final processed
+Processing gene ID 6110 (from 6110.final) (125/243)...
+  Using alignment: aligned_6110.FNA
+  Created: 6110.final_summary.txt
+  Created: 6110.final.tre
+  Created: 6110.final.txt
+Sat May  9 21:06:54 CST 2026: SUCCESS - 6110.final processed
+Processing gene ID 6128 (from 6128.final) (126/243)...
+  Using alignment: aligned_6128.FNA
+  Created: 6128.final_summary.txt
+  Created: 6128.final.tre
+  Created: 6128.final.txt
+Sat May  9 21:06:55 CST 2026: SUCCESS - 6128.final processed
+Processing gene ID 6130 (from 6130.final) (127/243)...
+  Using alignment: aligned_6130.FNA
+  Created: 6130.final_summary.txt
+  Created: 6130.final.tre
+  Created: 6130.final.txt
+Sat May  9 21:06:56 CST 2026: SUCCESS - 6130.final processed
+Processing gene ID 6139 (from 6139.final) (128/243)...
+  Using alignment: aligned_6139.FNA
+  Created: 6139.final_summary.txt
+  Created: 6139.final.tre
+  Created: 6139.final.txt
+Sat May  9 21:06:57 CST 2026: SUCCESS - 6139.final processed
+Processing gene ID 6148 (from 6148.final) (129/243)...
+  Using alignment: aligned_6148.FNA
+  Created: 6148.final_summary.txt
+  Created: 6148.final.tre
+  Created: 6148.final.txt
+Sat May  9 21:06:57 CST 2026: SUCCESS - 6148.final processed
+Processing gene ID 6164 (from 6164.final) (130/243)...
+  Using alignment: aligned_6164.FNA
+  Created: 6164.final_summary.txt
+  Created: 6164.final.tre
+  Created: 6164.final.txt
+Sat May  9 21:06:58 CST 2026: SUCCESS - 6164.final processed
+Processing gene ID 6176 (from 6176.final) (131/243)...
+  Using alignment: aligned_6176.FNA
+  Created: 6176.final_summary.txt
+  Created: 6176.final.tre
+  Created: 6176.final.txt
+Sat May  9 21:06:59 CST 2026: SUCCESS - 6176.final processed
+Processing gene ID 6216 (from 6216.final) (132/243)...
+  Using alignment: aligned_6216.FNA
+  Created: 6216.final_summary.txt
+  Created: 6216.final.tre
+  Created: 6216.final.txt
+Sat May  9 21:07:00 CST 2026: SUCCESS - 6216.final processed
+Processing gene ID 6221 (from 6221.final) (133/243)...
+  Using alignment: aligned_6221.FNA
+  Created: 6221.final_summary.txt
+  Created: 6221.final.tre
+  Created: 6221.final.txt
+Sat May  9 21:07:01 CST 2026: SUCCESS - 6221.final processed
+Processing gene ID 6226 (from 6226.final) (134/243)...
+  Using alignment: aligned_6226.FNA
+  Created: 6226.final_summary.txt
+  Created: 6226.final.tre
+  Created: 6226.final.txt
+Sat May  9 21:07:01 CST 2026: SUCCESS - 6226.final processed
+Processing gene ID 6258 (from 6258.final) (135/243)...
+  Using alignment: aligned_6258.FNA
+  Created: 6258.final_summary.txt
+  Created: 6258.final.tre
+  Created: 6258.final.txt
+Sat May  9 21:07:02 CST 2026: SUCCESS - 6258.final processed
+Processing gene ID 6270 (from 6270.final) (136/243)...
+  Using alignment: aligned_6270.FNA
+  Created: 6270.final_summary.txt
+  Created: 6270.final.tre
+  Created: 6270.final.txt
+Sat May  9 21:07:03 CST 2026: SUCCESS - 6270.final processed
+Processing gene ID 6274 (from 6274.final) (137/243)...
+  Using alignment: aligned_6274.FNA
+  Created: 6274.final_summary.txt
+  Created: 6274.final.tre
+  Created: 6274.final.txt
+Sat May  9 21:07:04 CST 2026: SUCCESS - 6274.final processed
+Processing gene ID 6282 (from 6282.final) (138/243)...
+  Using alignment: aligned_6282.FNA
+  Created: 6282.final_summary.txt
+  Created: 6282.final.tre
+  Created: 6282.final.txt
+Sat May  9 21:07:05 CST 2026: SUCCESS - 6282.final processed
+Processing gene ID 6295 (from 6295.final) (139/243)...
+  Using alignment: aligned_6295.FNA
+  Created: 6295.final_summary.txt
+  Created: 6295.final.tre
+  Created: 6295.final.txt
+Sat May  9 21:07:05 CST 2026: SUCCESS - 6295.final processed
+Processing gene ID 6298 (from 6298.final) (140/243)...
+  Using alignment: aligned_6298.FNA
+  Created: 6298.final_summary.txt
+  Created: 6298.final.tre
+  Created: 6298.final.txt
+Sat May  9 21:07:06 CST 2026: SUCCESS - 6298.final processed
+Processing gene ID 6299 (from 6299.final) (141/243)...
+  Using alignment: aligned_6299.FNA
+  Created: 6299.final_summary.txt
+  Created: 6299.final.tre
+  Created: 6299.final.txt
+Sat May  9 21:07:07 CST 2026: SUCCESS - 6299.final processed
+Processing gene ID 6303 (from 6303.final) (142/243)...
+  Using alignment: aligned_6303.FNA
+  Created: 6303.final_summary.txt
+  Created: 6303.final.tre
+  Created: 6303.final.txt
+Sat May  9 21:07:08 CST 2026: SUCCESS - 6303.final processed
+Processing gene ID 6318 (from 6318.final) (143/243)...
+  Using alignment: aligned_6318.FNA
+  Created: 6318.final_summary.txt
+  Created: 6318.final.tre
+  Created: 6318.final.txt
+Sat May  9 21:07:09 CST 2026: SUCCESS - 6318.final processed
+Processing gene ID 6320 (from 6320.final) (144/243)...
+  Using alignment: aligned_6320.FNA
+  Created: 6320.final_summary.txt
+  Created: 6320.final.tre
+  Created: 6320.final.txt
+Sat May  9 21:07:09 CST 2026: SUCCESS - 6320.final processed
+Processing gene ID 6363 (from 6363.final) (145/243)...
+  Using alignment: aligned_6363.FNA
+  Created: 6363.final_summary.txt
+  Created: 6363.final.tre
+  Created: 6363.final.txt
+Sat May  9 21:07:10 CST 2026: SUCCESS - 6363.final processed
+Processing gene ID 6373 (from 6373.final) (146/243)...
+  Using alignment: aligned_6373.FNA
+  Created: 6373.final_summary.txt
+  Created: 6373.final.tre
+  Created: 6373.final.txt
+Sat May  9 21:07:11 CST 2026: SUCCESS - 6373.final processed
+Processing gene ID 6376 (from 6376.final) (147/243)...
+  Using alignment: aligned_6376.FNA
+  Created: 6376.final_summary.txt
+  Created: 6376.final.tre
+  Created: 6376.final.txt
+Sat May  9 21:07:12 CST 2026: SUCCESS - 6376.final processed
+Processing gene ID 6379 (from 6379.final) (148/243)...
+  Using alignment: aligned_6379.FNA
+  Created: 6379.final_summary.txt
+  Created: 6379.final.tre
+  Created: 6379.final.txt
+Sat May  9 21:07:13 CST 2026: SUCCESS - 6379.final processed
+Processing gene ID 6387 (from 6387.final) (149/243)...
+  Using alignment: aligned_6387.FNA
+  Created: 6387.final_summary.txt
+  Created: 6387.final.tre
+  Created: 6387.final.txt
+Sat May  9 21:07:13 CST 2026: SUCCESS - 6387.final processed
+Processing gene ID 6393 (from 6393.final) (150/243)...
+  Using alignment: aligned_6393.FNA
+  Created: 6393.final_summary.txt
+  Created: 6393.final.tre
+  Created: 6393.final.txt
+Sat May  9 21:07:14 CST 2026: SUCCESS - 6393.final processed
+Processing gene ID 6401 (from 6401.final) (151/243)...
+  Using alignment: aligned_6401.FNA
+  Created: 6401.final_summary.txt
+  Created: 6401.final.tre
+  Created: 6401.final.txt
+Sat May  9 21:07:15 CST 2026: SUCCESS - 6401.final processed
+Processing gene ID 6404 (from 6404.final) (152/243)...
+  Using alignment: aligned_6404.FNA
+  Created: 6404.final_summary.txt
+  Created: 6404.final.tre
+  Created: 6404.final.txt
+Sat May  9 21:07:16 CST 2026: SUCCESS - 6404.final processed
+Processing gene ID 6405 (from 6405.final) (153/243)...
+  Using alignment: aligned_6405.FNA
+  Created: 6405.final_summary.txt
+  Created: 6405.final.tre
+  Created: 6405.final.txt
+Sat May  9 21:07:16 CST 2026: SUCCESS - 6405.final processed
+Processing gene ID 6407 (from 6407.final) (154/243)...
+  Using alignment: aligned_6407.FNA
+  Created: 6407.final_summary.txt
+  Created: 6407.final.tre
+  Created: 6407.final.txt
+Sat May  9 21:07:17 CST 2026: SUCCESS - 6407.final processed
+Processing gene ID 6412 (from 6412.final) (155/243)...
+  Using alignment: aligned_6412.FNA
+  Created: 6412.final_summary.txt
+  Created: 6412.final.tre
+  Created: 6412.final.txt
+Sat May  9 21:07:18 CST 2026: SUCCESS - 6412.final processed
+Processing gene ID 6420 (from 6420.final) (156/243)...
+  Using alignment: aligned_6420.FNA
+  Created: 6420.final_summary.txt
+  Created: 6420.final.tre
+  Created: 6420.final.txt
+Sat May  9 21:07:19 CST 2026: SUCCESS - 6420.final processed
+Processing gene ID 6432 (from 6432.final) (157/243)...
+  Using alignment: aligned_6432.FNA
+  Created: 6432.final_summary.txt
+  Created: 6432.final.tre
+  Created: 6432.final.txt
+Sat May  9 21:07:20 CST 2026: SUCCESS - 6432.final processed
+Processing gene ID 6439 (from 6439.final) (158/243)...
+  Using alignment: aligned_6439.FNA
+  Created: 6439.final_summary.txt
+  Created: 6439.final.tre
+  Created: 6439.final.txt
+Sat May  9 21:07:20 CST 2026: SUCCESS - 6439.final processed
+Processing gene ID 6447 (from 6447.final) (159/243)...
+  Using alignment: aligned_6447.FNA
+  Created: 6447.final_summary.txt
+  Created: 6447.final.tre
+  Created: 6447.final.txt
+Sat May  9 21:07:21 CST 2026: SUCCESS - 6447.final processed
+Processing gene ID 6449 (from 6449.final) (160/243)...
+  Using alignment: aligned_6449.FNA
+  Created: 6449.final_summary.txt
+  Created: 6449.final.tre
+  Created: 6449.final.txt
+Sat May  9 21:07:22 CST 2026: SUCCESS - 6449.final processed
+Processing gene ID 6450 (from 6450.final) (161/243)...
+  Using alignment: aligned_6450.FNA
+  Created: 6450.final_summary.txt
+  Created: 6450.final.tre
+  Created: 6450.final.txt
+Sat May  9 21:07:23 CST 2026: SUCCESS - 6450.final processed
+Processing gene ID 6454 (from 6454.final) (162/243)...
+  Using alignment: aligned_6454.FNA
+  Created: 6454.final_summary.txt
+  Created: 6454.final.tre
+  Created: 6454.final.txt
+Sat May  9 21:07:24 CST 2026: SUCCESS - 6454.final processed
+Processing gene ID 6459 (from 6459.final) (163/243)...
+  Using alignment: aligned_6459.FNA
+  Created: 6459.final_summary.txt
+  Created: 6459.final.tre
+  Created: 6459.final.txt
+Sat May  9 21:07:24 CST 2026: SUCCESS - 6459.final processed
+Processing gene ID 6460 (from 6460.final) (164/243)...
+  Using alignment: aligned_6460.FNA
+  Created: 6460.final_summary.txt
+  Created: 6460.final.tre
+  Created: 6460.final.txt
+Sat May  9 21:07:25 CST 2026: SUCCESS - 6460.final processed
+Processing gene ID 6462 (from 6462.final) (165/243)...
+  Using alignment: aligned_6462.FNA
+  Created: 6462.final_summary.txt
+  Created: 6462.final.tre
+  Created: 6462.final.txt
+Sat May  9 21:07:26 CST 2026: SUCCESS - 6462.final processed
+Processing gene ID 6492 (from 6492.final) (166/243)...
+  Using alignment: aligned_6492.FNA
+  Created: 6492.final_summary.txt
+  Created: 6492.final.tre
+  Created: 6492.final.txt
+Sat May  9 21:07:27 CST 2026: SUCCESS - 6492.final processed
+Processing gene ID 6494 (from 6494.final) (167/243)...
+  Using alignment: aligned_6494.FNA
+  Created: 6494.final_summary.txt
+  Created: 6494.final.tre
+  Created: 6494.final.txt
+Sat May  9 21:07:28 CST 2026: SUCCESS - 6494.final processed
+Processing gene ID 6498 (from 6498.final) (168/243)...
+  Using alignment: aligned_6498.FNA
+  Created: 6498.final_summary.txt
+  Created: 6498.final.tre
+  Created: 6498.final.txt
+Sat May  9 21:07:28 CST 2026: SUCCESS - 6498.final processed
+Processing gene ID 6500 (from 6500.final) (169/243)...
+  Using alignment: aligned_6500.FNA
+  Created: 6500.final_summary.txt
+  Created: 6500.final.tre
+  Created: 6500.final.txt
+Sat May  9 21:07:29 CST 2026: SUCCESS - 6500.final processed
+Processing gene ID 6527 (from 6527.final) (170/243)...
+  Using alignment: aligned_6527.FNA
+  Created: 6527.final_summary.txt
+  Created: 6527.final.tre
+  Created: 6527.final.txt
+Sat May  9 21:07:30 CST 2026: SUCCESS - 6527.final processed
+Processing gene ID 6528 (from 6528.final) (171/243)...
+  Using alignment: aligned_6528.FNA
+  Created: 6528.final_summary.txt
+  Created: 6528.final.tre
+  Created: 6528.final.txt
+Sat May  9 21:07:31 CST 2026: SUCCESS - 6528.final processed
+Processing gene ID 6531 (from 6531.final) (172/243)...
+  Using alignment: aligned_6531.FNA
+  Created: 6531.final_summary.txt
+  Created: 6531.final.tre
+  Created: 6531.final.txt
+Sat May  9 21:07:32 CST 2026: SUCCESS - 6531.final processed
+Processing gene ID 6532 (from 6532.final) (173/243)...
+  Using alignment: aligned_6532.FNA
+  Created: 6532.final_summary.txt
+  Created: 6532.final.tre
+  Created: 6532.final.txt
+Sat May  9 21:07:32 CST 2026: SUCCESS - 6532.final processed
+Processing gene ID 6533 (from 6533.final) (174/243)...
+  Using alignment: aligned_6533.FNA
+  Created: 6533.final_summary.txt
+  Created: 6533.final.tre
+  Created: 6533.final.txt
+Sat May  9 21:07:33 CST 2026: SUCCESS - 6533.final processed
+Processing gene ID 6538 (from 6538.final) (175/243)...
+  Using alignment: aligned_6538.FNA
+  Created: 6538.final_summary.txt
+  Created: 6538.final.tre
+  Created: 6538.final.txt
+Sat May  9 21:07:34 CST 2026: SUCCESS - 6538.final processed
+Processing gene ID 6550 (from 6550.final) (176/243)...
+  Using alignment: aligned_6550.FNA
+  Created: 6550.final_summary.txt
+  Created: 6550.final.tre
+  Created: 6550.final.txt
+Sat May  9 21:07:35 CST 2026: SUCCESS - 6550.final processed
+Processing gene ID 6557 (from 6557.final) (177/243)...
+  Using alignment: aligned_6557.FNA
+  Created: 6557.final_summary.txt
+  Created: 6557.final.tre
+  Created: 6557.final.txt
+Sat May  9 21:07:36 CST 2026: SUCCESS - 6557.final processed
+Processing gene ID 6559 (from 6559.final) (178/243)...
+  Using alignment: aligned_6559.FNA
+  Created: 6559.final_summary.txt
+  Created: 6559.final.tre
+  Created: 6559.final.txt
+Sat May  9 21:07:36 CST 2026: SUCCESS - 6559.final processed
+Processing gene ID 6570 (from 6570.final) (179/243)...
+  Using alignment: aligned_6570.FNA
+  Created: 6570.final_summary.txt
+  Created: 6570.final.tre
+  Created: 6570.final.txt
+Sat May  9 21:07:37 CST 2026: SUCCESS - 6570.final processed
+Processing gene ID 6601 (from 6601.final) (180/243)...
+  Using alignment: aligned_6601.FNA
+  Created: 6601.final_summary.txt
+  Created: 6601.final.tre
+  Created: 6601.final.txt
+Sat May  9 21:07:38 CST 2026: SUCCESS - 6601.final processed
+Processing gene ID 6620 (from 6620.final) (181/243)...
+  Using alignment: aligned_6620.FNA
+  Created: 6620.final_summary.txt
+  Created: 6620.final.tre
+  Created: 6620.final.txt
+Sat May  9 21:07:39 CST 2026: SUCCESS - 6620.final processed
+Processing gene ID 6631 (from 6631.final) (182/243)...
+  Using alignment: aligned_6631.FNA
+  Created: 6631.final_summary.txt
+  Created: 6631.final.tre
+  Created: 6631.final.txt
+Sat May  9 21:07:40 CST 2026: SUCCESS - 6631.final processed
+Processing gene ID 6639 (from 6639.final) (183/243)...
+  Using alignment: aligned_6639.FNA
+  Created: 6639.final_summary.txt
+  Created: 6639.final.tre
+  Created: 6639.final.txt
+Sat May  9 21:07:40 CST 2026: SUCCESS - 6639.final processed
+Processing gene ID 6641 (from 6641.final) (184/243)...
+  Using alignment: aligned_6641.FNA
+  Created: 6641.final_summary.txt
+  Created: 6641.final.tre
+  Created: 6641.final.txt
+Sat May  9 21:07:41 CST 2026: SUCCESS - 6641.final processed
+Processing gene ID 6649 (from 6649.final) (185/243)...
+  Using alignment: aligned_6649.FNA
+  Created: 6649.final_summary.txt
+  Created: 6649.final.tre
+  Created: 6649.final.txt
+Sat May  9 21:07:42 CST 2026: SUCCESS - 6649.final processed
+Processing gene ID 6652 (from 6652.final) (186/243)...
+  Using alignment: aligned_6652.FNA
+  Created: 6652.final_summary.txt
+  Created: 6652.final.tre
+  Created: 6652.final.txt
+Sat May  9 21:07:43 CST 2026: SUCCESS - 6652.final processed
+Processing gene ID 6667 (from 6667.final) (187/243)...
+  Using alignment: aligned_6667.FNA
+  Created: 6667.final_summary.txt
+  Created: 6667.final.tre
+  Created: 6667.final.txt
+Sat May  9 21:07:44 CST 2026: SUCCESS - 6667.final processed
+Processing gene ID 6689 (from 6689.final) (188/243)...
+  Using alignment: aligned_6689.FNA
+  Created: 6689.final_summary.txt
+  Created: 6689.final.tre
+  Created: 6689.final.txt
+Sat May  9 21:07:45 CST 2026: SUCCESS - 6689.final processed
+Processing gene ID 6705 (from 6705.final) (189/243)...
+  Using alignment: aligned_6705.FNA
+  Created: 6705.final_summary.txt
+  Created: 6705.final.tre
+  Created: 6705.final.txt
+Sat May  9 21:07:45 CST 2026: SUCCESS - 6705.final processed
+Processing gene ID 6717 (from 6717.final) (190/243)...
+  Using alignment: aligned_6717.FNA
+  Created: 6717.final_summary.txt
+  Created: 6717.final.tre
+  Created: 6717.final.txt
+Sat May  9 21:07:46 CST 2026: SUCCESS - 6717.final processed
+Processing gene ID 6732 (from 6732.final) (191/243)...
+  Using alignment: aligned_6732.FNA
+  Created: 6732.final_summary.txt
+  Created: 6732.final.tre
+  Created: 6732.final.txt
+Sat May  9 21:07:47 CST 2026: SUCCESS - 6732.final processed
+Processing gene ID 6733 (from 6733.final) (192/243)...
+  Using alignment: aligned_6733.FNA
+  Created: 6733.final_summary.txt
+  Created: 6733.final.tre
+  Created: 6733.final.txt
+Sat May  9 21:07:48 CST 2026: SUCCESS - 6733.final processed
+Processing gene ID 6738 (from 6738.final) (193/243)...
+  Using alignment: aligned_6738.FNA
+  Created: 6738.final_summary.txt
+  Created: 6738.final.tre
+  Created: 6738.final.txt
+Sat May  9 21:07:48 CST 2026: SUCCESS - 6738.final processed
+Processing gene ID 6746 (from 6746.final) (194/243)...
+  Using alignment: aligned_6746.FNA
+  Created: 6746.final_summary.txt
+  Created: 6746.final.tre
+  Created: 6746.final.txt
+Sat May  9 21:07:49 CST 2026: SUCCESS - 6746.final processed
+Processing gene ID 6782 (from 6782.final) (195/243)...
+  Using alignment: aligned_6782.FNA
+  Created: 6782.final_summary.txt
+  Created: 6782.final.tre
+  Created: 6782.final.txt
+Sat May  9 21:07:50 CST 2026: SUCCESS - 6782.final processed
+Processing gene ID 6785 (from 6785.final) (196/243)...
+  Using alignment: aligned_6785.FNA
+  Created: 6785.final_summary.txt
+  Created: 6785.final.tre
+  Created: 6785.final.txt
+Sat May  9 21:07:51 CST 2026: SUCCESS - 6785.final processed
+Processing gene ID 6792 (from 6792.final) (197/243)...
+  Using alignment: aligned_6792.FNA
+  Created: 6792.final_summary.txt
+  Created: 6792.final.tre
+  Created: 6792.final.txt
+Sat May  9 21:07:52 CST 2026: SUCCESS - 6792.final processed
+Processing gene ID 6797 (from 6797.final) (198/243)...
+  Using alignment: aligned_6797.FNA
+  Created: 6797.final_summary.txt
+  Created: 6797.final.tre
+  Created: 6797.final.txt
+Sat May  9 21:07:52 CST 2026: SUCCESS - 6797.final processed
+Processing gene ID 6825 (from 6825.final) (199/243)...
+  Using alignment: aligned_6825.FNA
+  Created: 6825.final_summary.txt
+  Created: 6825.final.tre
+  Created: 6825.final.txt
+Sat May  9 21:07:53 CST 2026: SUCCESS - 6825.final processed
+Processing gene ID 6859 (from 6859.final) (200/243)...
+  Using alignment: aligned_6859.FNA
+  Created: 6859.final_summary.txt
+  Created: 6859.final.tre
+  Created: 6859.final.txt
+Sat May  9 21:07:54 CST 2026: SUCCESS - 6859.final processed
+Processing gene ID 6860 (from 6860.final) (201/243)...
+  Using alignment: aligned_6860.FNA
+  Created: 6860.final_summary.txt
+  Created: 6860.final.tre
+  Created: 6860.final.txt
+Sat May  9 21:07:55 CST 2026: SUCCESS - 6860.final processed
+Processing gene ID 6865 (from 6865.final) (202/243)...
+  Using alignment: aligned_6865.FNA
+  Created: 6865.final_summary.txt
+  Created: 6865.final.tre
+  Created: 6865.final.txt
+Sat May  9 21:07:56 CST 2026: SUCCESS - 6865.final processed
+Processing gene ID 6875 (from 6875.final) (203/243)...
+  Using alignment: aligned_6875.FNA
+  Created: 6875.final_summary.txt
+  Created: 6875.final.tre
+  Created: 6875.final.txt
+Sat May  9 21:07:57 CST 2026: SUCCESS - 6875.final processed
+Processing gene ID 6883 (from 6883.final) (204/243)...
+  Using alignment: aligned_6883.FNA
+  Created: 6883.final_summary.txt
+  Created: 6883.final.tre
+  Created: 6883.final.txt
+Sat May  9 21:07:57 CST 2026: SUCCESS - 6883.final processed
+Processing gene ID 6886 (from 6886.final) (205/243)...
+  Using alignment: aligned_6886.FNA
+  Created: 6886.final_summary.txt
+  Created: 6886.final.tre
+  Created: 6886.final.txt
+Sat May  9 21:07:58 CST 2026: SUCCESS - 6886.final processed
+Processing gene ID 6893 (from 6893.final) (206/243)...
+  Using alignment: aligned_6893.FNA
+  Created: 6893.final_summary.txt
+  Created: 6893.final.tre
+  Created: 6893.final.txt
+Sat May  9 21:07:59 CST 2026: SUCCESS - 6893.final processed
+Processing gene ID 6909 (from 6909.final) (207/243)...
+  Using alignment: aligned_6909.FNA
+  Created: 6909.final_summary.txt
+  Created: 6909.final.tre
+  Created: 6909.final.txt
+Sat May  9 21:08:00 CST 2026: SUCCESS - 6909.final processed
+Processing gene ID 6913 (from 6913.final) (208/243)...
+  Using alignment: aligned_6913.FNA
+  Created: 6913.final_summary.txt
+  Created: 6913.final.tre
+  Created: 6913.final.txt
+Sat May  9 21:08:00 CST 2026: SUCCESS - 6913.final processed
+Processing gene ID 6914 (from 6914.final) (209/243)...
+  Using alignment: aligned_6914.FNA
+  Created: 6914.final_summary.txt
+  Created: 6914.final.tre
+  Created: 6914.final.txt
+Sat May  9 21:08:01 CST 2026: SUCCESS - 6914.final processed
+Processing gene ID 6924 (from 6924.final) (210/243)...
+  Using alignment: aligned_6924.FNA
+  Created: 6924.final_summary.txt
+  Created: 6924.final.tre
+  Created: 6924.final.txt
+Sat May  9 21:08:02 CST 2026: SUCCESS - 6924.final processed
+Processing gene ID 6946 (from 6946.final) (211/243)...
+  Using alignment: aligned_6946.FNA
+  Created: 6946.final_summary.txt
+  Created: 6946.final.tre
+  Created: 6946.final.txt
+Sat May  9 21:08:03 CST 2026: SUCCESS - 6946.final processed
+Processing gene ID 6954 (from 6954.final) (212/243)...
+  Using alignment: aligned_6954.FNA
+  Created: 6954.final_summary.txt
+  Created: 6954.final.tre
+  Created: 6954.final.txt
+Sat May  9 21:08:04 CST 2026: SUCCESS - 6954.final processed
+Processing gene ID 6955 (from 6955.final) (213/243)...
+  Using alignment: aligned_6955.FNA
+  Created: 6955.final_summary.txt
+  Created: 6955.final.tre
+  Created: 6955.final.txt
+Sat May  9 21:08:04 CST 2026: SUCCESS - 6955.final processed
+Processing gene ID 6962 (from 6962.final) (214/243)...
+  Using alignment: aligned_6962.FNA
+  Created: 6962.final_summary.txt
+  Created: 6962.final.tre
+  Created: 6962.final.txt
+Sat May  9 21:08:05 CST 2026: SUCCESS - 6962.final processed
+Processing gene ID 6968 (from 6968.final) (215/243)...
+  Using alignment: aligned_6968.FNA
+  Created: 6968.final_summary.txt
+  Created: 6968.final.tre
+  Created: 6968.final.txt
+Sat May  9 21:08:06 CST 2026: SUCCESS - 6968.final processed
+Processing gene ID 6977 (from 6977.final) (216/243)...
+  Using alignment: aligned_6977.FNA
+  Created: 6977.final_summary.txt
+  Created: 6977.final.tre
+  Created: 6977.final.txt
+Sat May  9 21:08:07 CST 2026: SUCCESS - 6977.final processed
+Processing gene ID 6979 (from 6979.final) (217/243)...
+  Using alignment: aligned_6979.FNA
+  Created: 6979.final_summary.txt
+  Created: 6979.final.tre
+  Created: 6979.final.txt
+Sat May  9 21:08:08 CST 2026: SUCCESS - 6979.final processed
+Processing gene ID 6992 (from 6992.final) (218/243)...
+  Using alignment: aligned_6992.FNA
+  Created: 6992.final_summary.txt
+  Created: 6992.final.tre
+  Created: 6992.final.txt
+Sat May  9 21:08:08 CST 2026: SUCCESS - 6992.final processed
+Processing gene ID 6995 (from 6995.final) (219/243)...
+  Using alignment: aligned_6995.FNA
+  Created: 6995.final_summary.txt
+  Created: 6995.final.tre
+  Created: 6995.final.txt
+Sat May  9 21:08:09 CST 2026: SUCCESS - 6995.final processed
+Processing gene ID 7024 (from 7024.final) (220/243)...
+  Using alignment: aligned_7024.FNA
+  Created: 7024.final_summary.txt
+  Created: 7024.final.tre
+  Created: 7024.final.txt
+Sat May  9 21:08:10 CST 2026: SUCCESS - 7024.final processed
+Processing gene ID 7028 (from 7028.final) (221/243)...
+  Using alignment: aligned_7028.FNA
+  Created: 7028.final_summary.txt
+  Created: 7028.final.tre
+  Created: 7028.final.txt
+Sat May  9 21:08:11 CST 2026: SUCCESS - 7028.final processed
+Processing gene ID 7029 (from 7029.final) (222/243)...
+  Using alignment: aligned_7029.FNA
+  Created: 7029.final_summary.txt
+  Created: 7029.final.tre
+  Created: 7029.final.txt
+Sat May  9 21:08:12 CST 2026: SUCCESS - 7029.final processed
+Processing gene ID 7067 (from 7067.final) (223/243)...
+  Using alignment: aligned_7067.FNA
+  Created: 7067.final_summary.txt
+  Created: 7067.final.tre
+  Created: 7067.final.txt
+Sat May  9 21:08:12 CST 2026: SUCCESS - 7067.final processed
+Processing gene ID 7111 (from 7111.final) (224/243)...
+  Using alignment: aligned_7111.FNA
+  Created: 7111.final_summary.txt
+  Created: 7111.final.tre
+  Created: 7111.final.txt
+Sat May  9 21:08:13 CST 2026: SUCCESS - 7111.final processed
+Processing gene ID 7128 (from 7128.final) (225/243)...
+  Using alignment: aligned_7128.FNA
+  Created: 7128.final_summary.txt
+  Created: 7128.final.tre
+  Created: 7128.final.txt
+Sat May  9 21:08:14 CST 2026: SUCCESS - 7128.final processed
+Processing gene ID 7136 (from 7136.final) (226/243)...
+  Using alignment: aligned_7136.FNA
+  Created: 7136.final_summary.txt
+  Created: 7136.final.tre
+  Created: 7136.final.txt
+Sat May  9 21:08:15 CST 2026: SUCCESS - 7136.final processed
+Processing gene ID 7141 (from 7141.final) (227/243)...
+  Using alignment: aligned_7141.FNA
+  Created: 7141.final_summary.txt
+  Created: 7141.final.tre
+  Created: 7141.final.txt
+Sat May  9 21:08:16 CST 2026: SUCCESS - 7141.final processed
+Processing gene ID 7194 (from 7194.final) (228/243)...
+  Using alignment: aligned_7194.FNA
+  Created: 7194.final_summary.txt
+  Created: 7194.final.tre
+  Created: 7194.final.txt
+Sat May  9 21:08:16 CST 2026: SUCCESS - 7194.final processed
+Processing gene ID 7241 (from 7241.final) (229/243)...
+  Using alignment: aligned_7241.FNA
+  Created: 7241.final_summary.txt
+  Created: 7241.final.tre
+  Created: 7241.final.txt
+Sat May  9 21:08:17 CST 2026: SUCCESS - 7241.final processed
+Processing gene ID 7296 (from 7296.final) (230/243)...
+  Using alignment: aligned_7296.FNA
+  Created: 7296.final_summary.txt
+  Created: 7296.final.tre
+  Created: 7296.final.txt
+Sat May  9 21:08:18 CST 2026: SUCCESS - 7296.final processed
+Processing gene ID 7313 (from 7313.final) (231/243)...
+  Using alignment: aligned_7313.FNA
+  Created: 7313.final_summary.txt
+  Created: 7313.final.tre
+  Created: 7313.final.txt
+Sat May  9 21:08:19 CST 2026: SUCCESS - 7313.final processed
+Processing gene ID 7324 (from 7324.final) (232/243)...
+  Using alignment: aligned_7324.FNA
+  Created: 7324.final_summary.txt
+  Created: 7324.final.tre
+  Created: 7324.final.txt
+Sat May  9 21:08:20 CST 2026: SUCCESS - 7324.final processed
+Processing gene ID 7325 (from 7325.final) (233/243)...
+  Using alignment: aligned_7325.FNA
+  Created: 7325.final_summary.txt
+  Created: 7325.final.tre
+  Created: 7325.final.txt
+Sat May  9 21:08:20 CST 2026: SUCCESS - 7325.final processed
+Processing gene ID 7333 (from 7333.final) (234/243)...
+  Using alignment: aligned_7333.FNA
+  Created: 7333.final_summary.txt
+  Created: 7333.final.tre
+  Created: 7333.final.txt
+Sat May  9 21:08:21 CST 2026: SUCCESS - 7333.final processed
+Processing gene ID 7336 (from 7336.final) (235/243)...
+  Using alignment: aligned_7336.FNA
+  Created: 7336.final_summary.txt
+  Created: 7336.final.tre
+  Created: 7336.final.txt
+Sat May  9 21:08:22 CST 2026: SUCCESS - 7336.final processed
+Processing gene ID 7363 (from 7363.final) (236/243)...
+  Using alignment: aligned_7363.FNA
+  Created: 7363.final_summary.txt
+  Created: 7363.final.tre
+  Created: 7363.final.txt
+Sat May  9 21:08:23 CST 2026: SUCCESS - 7363.final processed
+Processing gene ID 7367 (from 7367.final) (237/243)...
+  Using alignment: aligned_7367.FNA
+  Created: 7367.final_summary.txt
+  Created: 7367.final.tre
+  Created: 7367.final.txt
+Sat May  9 21:08:24 CST 2026: SUCCESS - 7367.final processed
+Processing gene ID 7371 (from 7371.final) (238/243)...
+  Using alignment: aligned_7371.FNA
+  Created: 7371.final_summary.txt
+  Created: 7371.final.tre
+  Created: 7371.final.txt
+Sat May  9 21:08:24 CST 2026: SUCCESS - 7371.final processed
+Processing gene ID 7572 (from 7572.final) (239/243)...
+  Using alignment: aligned_7572.FNA
+  Created: 7572.final_summary.txt
+  Created: 7572.final.tre
+  Created: 7572.final.txt
+Sat May  9 21:08:25 CST 2026: SUCCESS - 7572.final processed
+Processing gene ID 7577 (from 7577.final) (240/243)...
+  Using alignment: aligned_7577.FNA
+  Created: 7577.final_summary.txt
+  Created: 7577.final.tre
+  Created: 7577.final.txt
+Sat May  9 21:08:26 CST 2026: SUCCESS - 7577.final processed
+Processing gene ID 7583 (from 7583.final) (241/243)...
+  Using alignment: aligned_7583.FNA
+  Created: 7583.final_summary.txt
+  Created: 7583.final.tre
+  Created: 7583.final.txt
+Sat May  9 21:08:27 CST 2026: SUCCESS - 7583.final processed
+Processing gene ID 7602 (from 7602.final) (242/243)...
+  Using alignment: aligned_7602.FNA
+  Created: 7602.final_summary.txt
+  Created: 7602.final.tre
+  Created: 7602.final.txt
+Sat May  9 21:08:28 CST 2026: SUCCESS - 7602.final processed
+Processing gene ID 7628 (from 7628.final) (243/243)...
+  Using alignment: aligned_7628.FNA
+  Created: 7628.final_summary.txt
+  Created: 7628.final.tre
+  Created: 7628.final.txt
+Sat May  9 21:08:28 CST 2026: SUCCESS - 7628.final processed
+==============================================
+Processing complete!
+Successfully processed: 243 genes
+Failed: 0 genes
+Alignments not found: 0 genes
+Total output files in /home/stuint/M.C.L_A_26/FOUR_FOLDER_ANALYSIS/ALL_FNAs/GENE_TREES_ROOTED/SHRINK_GENES:
+730
+Sat May  9 21:08:29 CST 2026: Processing complete. Success: 243, Failed: 0, Missing alignments: 0
